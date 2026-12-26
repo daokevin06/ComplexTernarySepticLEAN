@@ -1,0 +1,30 @@
+{"synthetic": false,
+ "outputs":
+ {"o": ["3167496440443626706"],
+  "i": "5731921997422513365",
+  "c": "14773622282945134594"},
+ "log":
+ [{"message":
+   ".> LEAN_PATH=C:\\Users\\daoke\\Documents\\GitHub\\ComplexTernarySepticLEAN\\.lake\\packages\\Cli\\.lake\\build\\lib\\lean;C:\\Users\\daoke\\Documents\\GitHub\\ComplexTernarySepticLEAN\\.lake\\packages\\batteries\\.lake\\build\\lib\\lean;C:\\Users\\daoke\\Documents\\GitHub\\ComplexTernarySepticLEAN\\.lake\\packages\\Qq\\.lake\\build\\lib\\lean;C:\\Users\\daoke\\Documents\\GitHub\\ComplexTernarySepticLEAN\\.lake\\packages\\aesop\\.lake\\build\\lib\\lean;C:\\Users\\daoke\\Documents\\GitHub\\ComplexTernarySepticLEAN\\.lake\\packages\\proofwidgets\\.lake\\build\\lib\\lean;C:\\Users\\daoke\\Documents\\GitHub\\ComplexTernarySepticLEAN\\.lake\\packages\\importGraph\\.lake\\build\\lib\\lean;C:\\Users\\daoke\\Documents\\GitHub\\ComplexTernarySepticLEAN\\.lake\\packages\\LeanSearchClient\\.lake\\build\\lib\\lean;C:\\Users\\daoke\\Documents\\GitHub\\ComplexTernarySepticLEAN\\.lake\\packages\\plausible\\.lake\\build\\lib\\lean;C:\\Users\\daoke\\Documents\\GitHub\\ComplexTernarySepticLEAN\\.lake\\packages\\mathlib\\.lake\\build\\lib\\lean;C:\\Users\\daoke\\Documents\\GitHub\\ComplexTernarySepticLEAN\\.lake\\build\\lib\\lean c:\\Users\\daoke\\.elan\\toolchains\\leanprover--lean4---v4.24.0\\bin\\lean.exe C:\\Users\\daoke\\Documents\\GitHub\\ComplexTernarySepticLEAN\\TernarySeptic\\Rank.lean -o C:\\Users\\daoke\\Documents\\GitHub\\ComplexTernarySepticLEAN\\.lake\\build\\lib\\lean\\TernarySeptic\\Rank.olean -i C:\\Users\\daoke\\Documents\\GitHub\\ComplexTernarySepticLEAN\\.lake\\build\\lib\\lean\\TernarySeptic\\Rank.ilean -c C:\\Users\\daoke\\Documents\\GitHub\\ComplexTernarySepticLEAN\\.lake\\build\\ir\\TernarySeptic\\Rank.c --setup C:\\Users\\daoke\\Documents\\GitHub\\ComplexTernarySepticLEAN\\.lake\\build\\ir\\TernarySeptic\\Rank.setup.json --json",
+   "level": "trace"}],
+ "inputs":
+ [["TernarySeptic.Rank:deps",
+   [["deps",
+     [["ternary_septic/TernarySeptic:extraDep",
+       [["@ternary_septic:extraDep", "1723"]]],
+      ["imports",
+       [["TernarySeptic.Basic transitive imports (legacy)",
+         "7720979456661443851"],
+        ["TernarySeptic.Basic:importAllArts", "5929603293484632088"]]]]],
+    ["libs",
+     [["import dynlibs", "1723"],
+      ["package external libraries", "1723"],
+      ["module dynlibs", "1723"],
+      ["module plugins", "1723"]]]]],
+  ["Lean 4.24.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b",
+   "1165570713881806064"],
+  ["C:\\Users\\daoke\\Documents\\GitHub\\ComplexTernarySepticLEAN\\TernarySeptic\\Rank.lean",
+   "16153328127413512065"],
+  ["options", "1723"],
+  ["Module.leanArgs: #[]", "1723"]],
+ "depHash": "3564138624096139493"}

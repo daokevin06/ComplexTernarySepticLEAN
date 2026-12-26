@@ -1,0 +1,24 @@
+name: Lean verification
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          build: true
+          test: false
+      - name: Reject proof placeholders and custom axioms
+        run: |
+          if git grep -nE '\b(sorry|admit|axiom)\b' -- '*.lean'; then
+            exit 1
+          fi
+      - name: Kernel audit
+        run: |
+          lake env lean TernarySeptic.lean
+          printf 'import TernarySeptic\n#print axioms TernarySeptic.rankLE_zero\n#print axioms TernarySeptic.quartic_dimension_comparison\n#print axioms TernarySeptic.patchwork_seven\n' > /tmp/SepticAudit.lean
+          lake env lean /tmp/SepticAudit.lean

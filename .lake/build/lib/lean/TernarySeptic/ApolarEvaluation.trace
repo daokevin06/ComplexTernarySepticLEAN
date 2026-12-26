@@ -1,0 +1,31 @@
+{"synthetic": false,
+ "outputs":
+ {"o": ["10313188532198148701"],
+  "i": "5473154958076095415",
+  "c": "10454255138060280159"},
+ "log":
+ [{"message":
+   ".> LEAN_PATH=C:\\Users\\daoke\\Documents\\GitHub\\ComplexTernarySepticLEAN\\.lake\\packages\\Cli\\.lake\\build\\lib\\lean;C:\\Users\\daoke\\Documents\\GitHub\\ComplexTernarySepticLEAN\\.lake\\packages\\batteries\\.lake\\build\\lib\\lean;C:\\Users\\daoke\\Documents\\GitHub\\ComplexTernarySepticLEAN\\.lake\\packages\\Qq\\.lake\\build\\lib\\lean;C:\\Users\\daoke\\Documents\\GitHub\\ComplexTernarySepticLEAN\\.lake\\packages\\aesop\\.lake\\build\\lib\\lean;C:\\Users\\daoke\\Documents\\GitHub\\ComplexTernarySepticLEAN\\.lake\\packages\\proofwidgets\\.lake\\build\\lib\\lean;C:\\Users\\daoke\\Documents\\GitHub\\ComplexTernarySepticLEAN\\.lake\\packages\\importGraph\\.lake\\build\\lib\\lean;C:\\Users\\daoke\\Documents\\GitHub\\ComplexTernarySepticLEAN\\.lake\\packages\\LeanSearchClient\\.lake\\build\\lib\\lean;C:\\Users\\daoke\\Documents\\GitHub\\ComplexTernarySepticLEAN\\.lake\\packages\\plausible\\.lake\\build\\lib\\lean;C:\\Users\\daoke\\Documents\\GitHub\\ComplexTernarySepticLEAN\\.lake\\packages\\mathlib\\.lake\\build\\lib\\lean;C:\\Users\\daoke\\Documents\\GitHub\\ComplexTernarySepticLEAN\\.lake\\build\\lib\\lean c:\\Users\\daoke\\.elan\\toolchains\\leanprover--lean4---v4.24.0\\bin\\lean.exe C:\\Users\\daoke\\Documents\\GitHub\\ComplexTernarySepticLEAN\\TernarySeptic\\ApolarEvaluation.lean -o C:\\Users\\daoke\\Documents\\GitHub\\ComplexTernarySepticLEAN\\.lake\\build\\lib\\lean\\TernarySeptic\\ApolarEvaluation.olean -i C:\\Users\\daoke\\Documents\\GitHub\\ComplexTernarySepticLEAN\\.lake\\build\\lib\\lean\\TernarySeptic\\ApolarEvaluation.ilean -c C:\\Users\\daoke\\Documents\\GitHub\\ComplexTernarySepticLEAN\\.lake\\build\\ir\\TernarySeptic\\ApolarEvaluation.c --setup C:\\Users\\daoke\\Documents\\GitHub\\ComplexTernarySepticLEAN\\.lake\\build\\ir\\TernarySeptic\\ApolarEvaluation.setup.json --json",
+   "level": "trace"}],
+ "inputs":
+ [["TernarySeptic.ApolarEvaluation:deps",
+   [["deps",
+     [["ternary_septic/TernarySeptic:extraDep",
+       [["@ternary_septic:extraDep", "1723"]]],
+      ["imports",
+       [["TernarySeptic.DifferentialEvaluation transitive imports (legacy)",
+         "18419492245737190164"],
+        ["TernarySeptic.DifferentialEvaluation:importAllArts",
+         "4146272303866403888"]]]]],
+    ["libs",
+     [["import dynlibs", "1723"],
+      ["package external libraries", "1723"],
+      ["module dynlibs", "1723"],
+      ["module plugins", "1723"]]]]],
+  ["Lean 4.24.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b",
+   "1165570713881806064"],
+  ["C:\\Users\\daoke\\Documents\\GitHub\\ComplexTernarySepticLEAN\\TernarySeptic\\ApolarEvaluation.lean",
+   "8205104536369018127"],
+  ["options", "1723"],
+  ["Module.leanArgs: #[]", "1723"]],
+ "depHash": "18126253583638572575"}
